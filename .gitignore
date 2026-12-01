@@ -1,5 +1,6 @@
 .gradle/
 .idea/
+.zed/
 .kotlin/
 lib/
 out/
@@ -7,4 +8,7 @@ build/
 **/kotlin/build/
 **/java/build/
 **/resources/inputs/*.txt
+*.class
 *.iml
+.project
+.settings/org.eclipse.buildship.core.prefs
