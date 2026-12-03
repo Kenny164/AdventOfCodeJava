@@ -9,7 +9,7 @@ public class Day02Test {
 
         @Test
         void bothPartsExpected() {
-            Assertions.assertEquals(0, day.part1());
-            Assertions.assertEquals(0, day.part2());
+            Assertions.assertEquals(16L, day.part1());
+            Assertions.assertEquals(0L, day.part2());
         }
 }
